@@ -1,0 +1,13 @@
+# XAMPP / PHP
+FUNC/config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Git
+.git/

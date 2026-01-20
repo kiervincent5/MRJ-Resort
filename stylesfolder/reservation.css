@@ -1,0 +1,223 @@
+/* RESERVATION PAGE CSS - Premium Black & White Theme */
+
+:root {
+    --primary-black: #1a1a1a;
+    --pure-white: #ffffff;
+    --light-gray: #f8f9fa;
+    --border-color: #e0e0e0;
+    --accent-gray: #333333;
+    --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.rf-container {
+    padding: 6rem 2rem;
+    min-height: calc(100vh - 100px);
+    background: var(--pure-white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rf-card {
+    width: 100%;
+    max-width: 1000px;
+    background: var(--pure-white);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-premium);
+    overflow: hidden;
+}
+
+.rf-header {
+    background: var(--primary-black);
+    padding: 3rem 2rem;
+    text-align: center;
+    color: var(--pure-white);
+}
+
+.rf-header h1 {
+    font-size: 2.5rem;
+    font-family: 'Outfit', sans-serif;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.rf-header p {
+    font-size: 1rem;
+    opacity: 0.8;
+    font-weight: 300;
+}
+
+.rf-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+/* Room Info Column */
+.rf-room-info {
+    border-right: 1px solid var(--border-color);
+    background: var(--light-gray);
+}
+
+.room-image-preview {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+}
+
+.room-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.room-price-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: var(--primary-black);
+    color: var(--pure-white);
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    z-index: 2;
+}
+
+.room-details {
+    padding: 2.5rem;
+}
+
+.room-details h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-black);
+    font-family: 'Outfit', sans-serif;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.room-details h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background: var(--primary-black);
+}
+
+.room-details p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.room-stars {
+    color: var(--primary-black);
+    font-size: 1.2rem;
+    display: flex;
+    gap: 5px;
+}
+
+/* Form Container Column */
+.rf-form-container {
+    padding: 3rem;
+    background: var(--pure-white);
+}
+
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--primary-black);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    background: var(--pure-white);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+    border-radius: 0;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-black);
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.form-message {
+    padding: 1rem;
+    background: #fdfdfd;
+    border-left: 4px solid var(--primary-black);
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 3rem;
+}
+
+.btn-submit {
+    background: var(--primary-black);
+    color: var(--pure-white);
+    border: 1px solid var(--primary-black);
+    padding: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-submit:hover {
+    background: var(--pure-white);
+    color: var(--primary-black);
+}
+
+.btn-back {
+    text-align: center;
+    color: #777;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.btn-back:hover {
+    color: var(--primary-black);
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .rf-grid {
+        grid-template-columns: 1fr;
+    }
+    .rf-room-info {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .rf-container {
+        padding: 4rem 1rem;
+    }
+}

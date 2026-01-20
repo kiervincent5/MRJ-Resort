@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+*{
+   font-family: 'Poppins', sans-serif;
+   margin:0; padding:0;
+   box-sizing: border-box;
+   outline: none; border:none;
+   text-decoration: none;
+}
+
+/* Back to Home Button */
+.back{
+   position: absolute;
+   top: 2rem;
+   left: 2rem;
+   z-index: 1000;
+}
+
+.back h1{
+   font-size: 1rem;
+   color: var(--white, #ffffff);
+   font-weight: 500;
+}
+
+.back .home{
+   color: var(--white, #ffffff);
+   background: rgba(0, 0, 0, 0.3);
+   padding: 0.75rem 1.5rem;
+   border-radius: 8px;
+   border: 2px solid rgba(255, 255, 255, 0.3);
+   backdrop-filter: blur(10px);
+   transition: all 0.3s ease;
+   display: inline-block;
+   font-weight: 600;
+}
+
+.back .home:hover{
+   background: rgba(255, 255, 255, 0.2);
+   border-color: rgba(255, 255, 255, 0.5);
+   transform: translateY(-2px);
+}
+
+/* Login Container */
+.form-container{
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 20px;
+   background: linear-gradient(135deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%),
+               url(../HOME/bg2.jpg) no-repeat center center/cover;
+   position: relative;
+}
+
+.form-container::before{
+   content: '';
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   background: radial-gradient(circle at 50% 50%, transparent 0%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+/* Login Form */
+.form-container form{
+   position: relative;
+   z-index: 10;
+   padding: 3rem 2.5rem;
+   border-radius: 16px;
+   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+   background: rgba(255, 255, 255, 0.95);
+   backdrop-filter: blur(20px);
+   text-align: center;
+   width: 100%;
+   max-width: 450px;
+   border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.form-container form h3{
+   font-size: 2rem;
+   text-transform: uppercase;
+   margin-bottom: 2rem;
+   color: #000000;
+   font-weight: 700;
+   letter-spacing: 1px;
+}
+
+.form-container form input,
+.form-container form select{
+   width: 100%;
+   padding: 1rem 1.25rem;
+   font-size: 1rem;
+   margin: 0.75rem 0;
+   background: #ffffff;
+   border-radius: 8px;
+   color: #000000;
+   border: 2px solid #e5e5e5;
+   transition: all 0.3s ease;
+   font-family: 'Inter', sans-serif;
+}
+
+.form-container form input:focus,
+.form-container form select:focus{
+   border-color: #000000;
+   box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-container form input::placeholder{
+   color: #999999;
+}
+
+.form-container form select option{
+   background: #ffffff;
+   color: #000000;
+}
+
+/* Submit Button */
+.form-container form .form-btn{
+   background: #000000;
+   color: #ffffff;
+   text-transform: uppercase;
+   font-size: 1rem;
+   font-weight: 600;
+   cursor: pointer;
+   margin-top: 1rem;
+   letter-spacing: 1px;
+   transition: all 0.3s ease;
+   border: 2px solid #000000;
+}
+
+.form-container form .form-btn:hover{
+   background: #ffffff;
+   color: #000000;
+   transform: translateY(-2px);
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Register Link */
+.form-container form p{
+   margin-top: 1.5rem;
+   font-size: 0.95rem;
+   color: #666666;
+}
+
+.form-container form p a{
+   color: #000000;
+   font-weight: 600;
+   transition: all 0.3s ease;
+}
+
+.form-container form p a:hover{
+   text-decoration: underline;
+}
+
+/* Error Message */
+.form-container form .error-msg{
+   margin: 1rem 0;
+   display: block;
+   background: rgba(239, 68, 68, 0.1);
+   color: #dc2626;
+   border-radius: 8px;
+   font-size: 0.95rem;
+   padding: 0.875rem;
+   border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+   .form-container form{
+       padding: 2rem 1.5rem;
+       max-width: 100%;
+   }
+
+   .form-container form h3{
+       font-size: 1.5rem;
+   }
+
+   .back{
+       top: 1rem;
+       left: 1rem;
+   }
+
+   .back h1{
+       font-size: 0.85rem;
+   }
+
+   .back .home{
+       padding: 0.6rem 1.2rem;
+       font-size: 0.9rem;
+   }
+}
